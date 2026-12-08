@@ -200,4 +200,4 @@ covered by reproducible regression budgets. See
 
 ## License
 
-MIT
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

@@ -14,7 +14,7 @@
   "bugs": {
     "url": "https://github.com/AndrewM-F/pi-autosuggestions/issues"
   },
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "Andrew Mahoney-Fernandes <AndrewM-F>",
   "repository": {
     "type": "git",
@@ -64,7 +64,10 @@
     "@earendil-works/pi-tui": "*"
   },
   "overrides": {
-    "undici": "^8.12.2"
+    "cross-spawn": "^7.1.2",
+    "minimatch": "^11.0.12",
+    "undici": "^8.12.2",
+    "ws": "^8.23.1"
   },
   "engines": {
     "node": ">=24.18.0"
