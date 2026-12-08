@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.33](https://github.com/AndrewM-F/pi-autosuggestions/compare/pi-autosuggestions-v0.8.32...pi-autosuggestions-v0.8.33) (2026-12-08)
+
+
+### Documentation
+
+* citation-and-notice ([#113](https://github.com/AndrewM-F/pi-autosuggestions/issues/113)) ([e7c61d6](https://github.com/AndrewM-F/pi-autosuggestions/commit/e7c61d60b4b6051bf77b1e2621ed1340e6673937))
+
 ## [0.8.32](https://github.com/AndrewM-F/pi-autosuggestions/compare/pi-autosuggestions-v0.8.31...pi-autosuggestions-v0.8.32) (2026-11-24)
 
 
