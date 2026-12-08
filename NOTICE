@@ -1,7 +1,12 @@
-Copyright (C) 2026 AndrewM-F
+pi-autosuggestions
+Copyright (c) 2026 Andrew Mahoney-Fernandes (AndrewM-F)
 
-This repository is distributed under the GNU Affero General Public License
-version 3 or later (AGPL-3.0-or-later). The complete license text is available
-at https://www.gnu.org/licenses/agpl-3.0.txt.
+This repository is free software, distributed under the Apache License,
+Version 2.0. The terms are in LICENSE and at
+https://www.apache.org/licenses/LICENSE-2.0.
+
+This file is the notice Apache-2.0 section 4(d) asks us to carry. It records
+what this repository contains that is not its own work. It grants no rights of
+its own.
 
 Individual files may retain their original copyright and license notices.

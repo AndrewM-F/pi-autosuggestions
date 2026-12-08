@@ -14,7 +14,7 @@
   "bugs": {
     "url": "https://github.com/AndrewM-F/pi-autosuggestions/issues"
   },
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "Andrew Mahoney-Fernandes <AndrewM-F>",
   "repository": {
     "type": "git",
