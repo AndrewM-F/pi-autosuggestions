@@ -4,9 +4,11 @@
 
 This guide is the operating contract for humans and automation contributing to this repository.
 
+Open every pull request at https://github.com/AndrewM-F/pi-autosuggestions/pulls; that is where work is reviewed and merged.
+
 It applies to TypeScript, Rust, Python, and mixed-language projects using this template.
 
-Quick links: [Code of Conduct](./CODE_OF_CONDUCT.md) · [Security Policy](./SECURITY.md) · [Pull Request Template](./PULL_REQUEST_TEMPLATE.md)
+Quick links: [Code of Conduct](.github/CODE_OF_CONDUCT.md) · [Security Policy](.github/SECURITY.md) · [Pull Request Template](.github/PULL_REQUEST_TEMPLATE.md)
 
 ### Contents
 
@@ -212,7 +214,7 @@ Every pull request should make these questions easy to answer:
 - Does it require migration, deployment, configuration, or rollback work?
 - Which files or areas deserve focused review?
 
-Keep pull requests focused and reviewable. Include screenshots or recordings for user-facing changes. Link related issues and use `Closes #123` when appropriate. Complete the [pull request template](./PULL_REQUEST_TEMPLATE.md).
+Keep pull requests focused and reviewable. Include screenshots or recordings for user-facing changes. Link related issues and use `Closes #123` when appropriate. Complete the [pull request template](.github/PULL_REQUEST_TEMPLATE.md).
 
 <!-- /code-foundry-managed: pull-request-standards -->
 
@@ -260,7 +262,7 @@ Reviewers focus on correctness, security, maintainability, test coverage, operat
 
 ## Security and emergencies
 
-Report vulnerabilities privately using [SECURITY.md](./SECURITY.md), never in a public issue or pull request.
+Report vulnerabilities privately using [SECURITY.md](.github/SECURITY.md), never in a public issue or pull request.
 
 For an urgent production or security issue:
 
