@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.34](https://github.com/AndrewM-F/pi-autosuggestions/compare/pi-autosuggestions-v0.8.33...pi-autosuggestions-v0.8.34) (2026-12-09)
+
+
+### Maintenance
+
+* retire the old handle and keep the community files where each forge reads them ([#115](https://github.com/AndrewM-F/pi-autosuggestions/issues/115)) ([7093ff1](https://github.com/AndrewM-F/pi-autosuggestions/commit/7093ff11657cf37663a563c372dd9fb1e09c0446))
+
 ## [0.8.33](https://github.com/AndrewM-F/pi-autosuggestions/compare/pi-autosuggestions-v0.8.32...pi-autosuggestions-v0.8.33) (2026-12-08)
 
 
